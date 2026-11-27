@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yomeru - Livraria & Mangás</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barra de Aviso / Urgência -->
+  <div class="top-bar">
+    Frete grátis nas compras acima de R$ 149,00 • Use o cupom <strong>PRIMEIRA10</strong>
+  </div>
+
+  <!-- Cabeçalho Principal -->
+  <header class="main-header">
+    <div class="container header-content">
+      <a href="index.html" class="logo">YOMERU</a>
+
+      <form class="search-bar">
+        <input type="text" placeholder="Busque por título, autor, mangá ou ISBN...">
+        <button type="submit">Buscar</button>
+      </form>
+
+      <div class="header-actions">
+        <a href="#">♡ Favoritos</a>
+        <a href="#">🛒 Carrinho (0)</a>
+        <a href="login.html">👤 Entrar</a>
+      </div>
+    </div>
+
+    <!-- Barra de Categorias -->
+    <nav class="category-nav">
+      <div class="container">
+        <ul class="category-list">
+          <li><a href="#">Lançamentos</a></li>
+          <li><a href="#">Mais Vendidos</a></li>
+          <li><a href="#">Mangás & Manhwas</a></li>
+          <li><a href="#">HQs & Comics</a></li>
+          <li><a href="#">Ficção & Fantasia</a></li>
+          <li><a href="#">Box & Coleções</a></li>
+          <li><a href="#">Ofertas</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+      <div class="hero-text">
+        <h1>Semana do Mangá & Fantasia</h1>
+        <p>Complete sua coleção com até 30% de desconto nos principais títulos e volumes selecionados.</p>
+        <a href="#vitrine" class="btn-hero">Conferir Ofertas</a>
+      </div>
+    </section>
+
+    <!-- Faixa de Benefícios (Quebra de Objeções) -->
+    <section class="benefits-bar">
+      <div class="benefit-card">🚚 Frete Grátis acima de R$ 149</div>
+      <div class="benefit-card">🏷️ 10% OFF na 1ª compra (OFF10)</div>
+      <div class="benefit-card">💳 Parcele em até 6x sem juros</div>
+    </section>
+
+    <!-- Vitrine 1: Mais Vendidos -->
+    <section id="vitrine">
+      <div class="section-header">
+        <h2>Mais Vendidos da Semana</h2>
+        <a href="#" style="color: var(--primary); text-decoration: none; font-weight: 600;">Ver todos →</a>
+      </div>
+
+      <div class="books-grid">
+        <!-- Card de Produto 1 -->
+        <article class="book-card">
+          <div class="book-cover-wrapper">
+            <img src="https://placehold.co/300x450/e2e8f0/1e293b?text=Solo+Leveling+Vol.+1" alt="Solo Leveling Vol. 1">
+            <button class="btn-wishlist" title="Favoritar">♡</button>
+          </div>
+          <h3 class="book-title">Solo Leveling - Vol. 01 (Edição Colorida)</h3>
+          <p class="book-author">Chugong</p>
+          <div class="book-rating">★★★★★ <span>(412)</span></div>
+          <div class="book-pricing">
+            <span class="old-price">R$ 59,90</span>
+            <span class="current-price">R$ 44,90</span>
+          </div>
+          <button class="btn-add-cart">Adicionar</button>
+        </article>
+
+        <!-- Card de Produto 2 -->
+        <article class="book-card">
+          <div class="book-cover-wrapper">
+            <img src="https://placehold.co/300x450/e2e8f0/1e293b?text=Chainsaw+Man+Vol.+1" alt="Chainsaw Man Vol. 1">
+            <button class="btn-wishlist" title="Favoritar">♡</button>
+          </div>
+          <h3 class="book-title">Chainsaw Man - Vol. 01</h3>
+          <p class="book-author">Tatsuki Fujimoto</p>
+          <div class="book-rating">★★★★★ <span>(289)</span></div>
+          <div class="book-pricing">
+            <span class="old-price">R$ 39,90</span>
+            <span class="current-price">R$ 29,90</span>
+          </div>
+          <button class="btn-add-cart">Adicionar</button>
+        </article>
+
+        <!-- Card de Produto 3 -->
+        <article class="book-card">
+          <div class="book-cover-wrapper">
+            <img src="https://placehold.co/300x450/e2e8f0/1e293b?text=O+Hobbit" alt="O Hobbit">
+            <button class="btn-wishlist" title="Favoritar">♡</button>
+          </div>
+          <h3 class="book-title">O Hobbit - Edição de Colecionador Capa Dura</h3>
+          <p class="book-author">J.R.R. Tolkien</p>
+          <div class="book-rating">★★★★★ <span>(854)</span></div>
+          <div class="book-pricing">
+            <span class="old-price">R$ 69,90</span>
+            <span class="current-price">R$ 49,90</span>
+          </div>
+          <button class="btn-add-cart">Adicionar</button>
+        </article>
+
+        <!-- Card de Produto 4 -->
+        <article class="book-card">
+          <div class="book-cover-wrapper">
+            <img src="https://placehold.co/300x450/e2e8f0/1e293b?text=Jujutsu+Kaisen+Vol.+1" alt="Jujutsu Kaisen Vol. 1">
+            <button class="btn-wishlist" title="Favoritar">♡</button>
+          </div>
+          <h3 class="book-title">Jujutsu Kaisen: Batalha de Feiticeiros - Vol. 01</h3>
+          <p class="book-author">Gege Akutami</p>
+          <div class="book-rating">★★★★☆ <span>(195)</span></div>
+          <div class="book-pricing">
+            <span class="old-price">R$ 37,90</span>
+            <span class="current-price">R$ 28,40</span>
+          </div>
+          <button class="btn-add-cart">Adicionar</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar - Yomeru</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="login-page">
+    <!-- Logo limpa centralizada (sem menus de distração) -->
+    <a href="index.html" class="logo" style="font-size: 2rem;">YOMERU</a>
+
+    <div class="login-card">
+      <h1>Fazer login</h1>
+      <p class="login-subtitle">Acesse sua conta para acompanhar pedidos e favoritos.</p>
+
+      <form action="index.html">
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="seuemail@exemplo.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Senha</label>
+          <input type="password" id="password" placeholder="Digite sua senha" required>
+        </div>
+
+        <div class="form-links">
+          <a href="#">Esqueceu sua senha?</a>
+        </div>
+
+        <button type="submit" class="btn-login">Continuar</button>
+      </form>
+
+      <div class="login-divider">Novo por aqui?</div>
+
+      <a href="#" class="btn-register-outline">Criar sua conta Yomeru</a>
+    </div>
+  </main>
+
+</body>
+</html>
